@@ -1,0 +1,25 @@
+# Ignore virtual environment
+venv/
+__pycache__/
+
+# Ignore dataset, models, and large files
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.csv
+*.zip
+*.tar
+*.gz
+
+# Ignore notebook and system files
+*.ipynb_checkpoints
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+logs/

@@ -145,7 +145,7 @@ model.compile(optimizer=Adam(learning_rate=0.0001),
               metrics=['accuracy'])
 
 # Train the Model
-EPOCHS = 15
+EPOCHS = 30
 
 history = model.fit(
     train_dataset,
